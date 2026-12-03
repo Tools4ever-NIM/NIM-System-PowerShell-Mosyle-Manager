@@ -343,6 +343,20 @@ function Idm-SystemInfo {
                 tooltip = 'Initial delay before exponential backoff (1-60 seconds). Retry-After takes precedence when longer.'
                 value = 15
             }
+			@{
+                name = 'nr_of_sessions'
+                type = 'textbox'
+                label = 'Max. number of simultaneous sessions'
+                description = ''
+                value = 1
+            }
+            @{
+                name = 'sessions_idle_timeout'
+                type = 'textbox'
+                label = 'Session cleanup idle time (minutes)'
+                description = ''
+                value = 1
+            }
         )
     }
 
